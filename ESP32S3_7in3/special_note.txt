@@ -1,0 +1,31 @@
+Arduino uno 
+Flash 存储空间：32 KB（其中 0.5 KB 用于引导程序）
+SRAM（静态随机存取存储器）：2 KB
+EEPROM（电可擦可编程只读存储器）：1 KB
+特别说明:
+最大可以显示300*180像素大小的七色图片（占用约26kb 的Flash）。
+如果你想要更换图片，可以按照用户使用手册里的图片处理和取模步骤自行准备图片。
+然后把txt文件里的内容复制到image.c文件中,具体请查阅用户使用手册。
+
+
+
+Arduino uno
+Flash memory: 32 KB (of which 0.5 KB is used for bootloader)
+SRAM (Static Random Access Memory): 2 KB
+EEPROM (Electrically Erasable Programmable Read-Only Memory): 1 KB
+Special Note:
+It can display seven-color pictures with a maximum size of 300*180 pixels (occupies about 26kb of Flash).
+If you want to change the image, you can prepare the image yourself by following the image processing and impression-taking steps in the user manual.
+Then copy the contents of the txt file to the image.c file. Please refer to the user manual for details.
+
+
+
+ESP32平台出现该错误：
+c:/users/admin/appdata/local/arduino15/packages/esp32/tools/xtensa-esp32-elf-gcc/1.22.0-97-gc752ad5-5.2.0/bin/../lib/gcc/xtensa-esp32-elf/5.2.0/../../../../xtensa-esp32-elf/bin/ld.exe: C:\Users\Admin\AppData\Local\Temp\arduino\sketches\B88CC0B99C77736943B9A46892D20134/ESP32_7in3_gui.ino.elf section `.dram0.bss' will not fit in region `dram0_0_seg'
+c:/users/admin/appdata/local/arduino15/packages/esp32/tools/xtensa-esp32-elf-gcc/1.22.0-97-gc752ad5-5.2.0/bin/../lib/gcc/xtensa-esp32-elf/5.2.0/../../../../xtensa-esp32-elf/bin/ld.exe: DRAM segment data does not fit.
+c:/users/admin/appdata/local/arduino15/packages/esp32/tools/xtensa-esp32-elf-gcc/1.22.0-97-gc752ad5-5.2.0/bin/../lib/gcc/xtensa-esp32-elf/5.2.0/../../../../xtensa-esp32-elf/bin/ld.exe: region `dram0_0_seg' overflowed by 81040 bytes
+collect2.exe: error: ld returned 1 exit status
+
+exit status 1
+
+Compilation error: exit status 1
